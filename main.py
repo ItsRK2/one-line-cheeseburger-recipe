@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 RECIPE = (
     "Toast a sesame bun; griddle a thin 2oz salted beef patty till crisp; "
-    "melt American cheese; stack pickles, diced onion, ketchup, mustard; serve hot."
+    "melt a slice of American cheese; stack pickles, diced onion, ketchup, mustard; serve hot."
 )
 
 
